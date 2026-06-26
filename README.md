@@ -89,3 +89,12 @@ Check out [our documentation](https://docs.astro.build) or jump into our [Discor
 ## License
 
 Licensed under the [GPL-3.0](https://github.com/JustGoodUI/dante-astro-theme/blob/main/LICENSE) license.
+
+## Correr
+- astro.config.mjs =>     site: siteConfig.website,
+- github.com => github.dev
+## Configurar las acciones de github
+- Crear archivo .github/workflows => deploy.yml
+- Settings > pages > source => github actions
+- Hacer commit en main y listo!
+
