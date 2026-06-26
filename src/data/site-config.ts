@@ -40,8 +40,8 @@ export type SiteConfig = {
 
 const siteConfig: SiteConfig = {
     website: 'https://Jhoannsulca.github.io',
-    title: 'Alonso Marck Sulca',
-    subtitle: 'Este es mi blog personall',
+    title: 'Jhoann Amilcar Sulca Quispe',
+    subtitle: 'Este es mi blog personal',
     description: 'Astro.js and Tailwind CSS theme for blog and portfolio by justgoodui.com',
     image: {
         src: '/dante-preview.jpg',
