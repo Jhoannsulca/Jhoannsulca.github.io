@@ -1,7 +1,7 @@
 ---
 title: Reservas de canchas
 description: Aplicación web para gestionar reservas, adelantos y caja en canchas deportivas. En fase de pruebas.
-publishDate: '2026-12-26'
+publishDate: '2026-12-24'
 isFeatured: true
 ---
 
