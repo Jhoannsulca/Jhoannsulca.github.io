@@ -15,6 +15,6 @@ Es una aplicación web para quienes administran canchas deportivas. Reúne en un
 
 **Tecnologías:** Next.js, desplegado en Vercel.
 
-[Abrir la aplicación](https://reservas-canchas-chi.vercel.app)
+<a href="https://reservas-canchas-chi.vercel.app" target="_blank" rel="noopener noreferrer">Abrir la aplicación</a>
 
 Forma parte de un grupo de aplicaciones para entornos deportivos que estoy desarrollando.
