@@ -16,12 +16,6 @@ export type Hero = {
     actions?: Link[];
 };
 
-export type Subscribe = {
-    title?: string;
-    text?: string;
-    formUrl: string;
-};
-
 export type SiteConfig = {
     website: string;
     logo?: Image;
@@ -33,7 +27,6 @@ export type SiteConfig = {
     footerNavLinks?: Link[];
     socialLinks?: Link[];
     hero?: Hero;
-    subscribe?: Subscribe;
     postsPerPage?: number;
     projectsPerPage?: number;
 };
@@ -41,12 +34,9 @@ export type SiteConfig = {
 const siteConfig: SiteConfig = {
     website: 'https://Jhoannsulca.github.io',
     title: 'Jhoann Amilcar Sulca Quispe',
-    subtitle: 'Este es mi blog personal',
-    description: 'Astro.js and Tailwind CSS theme for blog and portfolio by justgoodui.com',
-    image: {
-        src: '/dante-preview.jpg',
-        alt: 'Dante - Astro.js and Tailwind CSS theme'
-    },
+    subtitle: 'Desarrollador y QA',
+    description: 'Portfolio de Jhoann Sulca, desarrollador y QA. Aplicaciones web y móviles con Java, Next.js, Angular y Flutter.',
+    // Cuando publiques tu primer artículo en src/content/blog, agrega { text: 'Blog', href: '/blog' }
     headerNavLinks: [
         {
             text: 'Inicio',
@@ -57,65 +47,45 @@ const siteConfig: SiteConfig = {
             href: '/projects'
         },
         {
-            text: 'Blog',
-            href: '/blog'
-        },
-        {
-            text: 'GitHub',
-            href: 'https://Jhoannsulca.github.io'
-        }
-    ],
-    footerNavLinks: [
-        {
-            text: 'Acerda de',
+            text: 'Acerca de',
             href: '/about'
         },
         {
             text: 'Contacto',
             href: '/contact'
-        },
-        {
-            text: 'Términos',
-            href: '/terms'
-        },
-        // {
-        //     text: 'D',
-        //     href: 'https://github.com/JustGoodUI/dante-astro-theme'
-        // }
+        }
     ],
     socialLinks: [
         {
+            text: 'GitHub',
+            href: 'https://github.com/Jhoannsulca'
+        },
+        {
+            text: 'LinkedIn',
+            href: 'https://www.linkedin.com/in/jhoannsulca/'
+        },
+        {
             text: 'Facebook',
             href: 'https://www.facebook.com/Wadafa.shit/'
-        },
-        {
-            text: 'Instagram',
-            href: 'https://instagram.com/'
-        },
-        {
-            text: 'X/Twitter',
-            href: 'https://twitter.com/'
         }
     ],
     hero: {
-        title: 'Hola a todos y bienvenidos a mi lugar en la web!',
-        text: "Soy **Jhoann Amilcar Sulca**, un desarollador web, Dedicado a los ámbitos de la colaboración y la inteligencia artificial. Aprecio profundamente el software de vanguardia, el diseño visual y los principios del crecimiento impulsado por el producto.",
+        title: 'Desarrollo y pruebo aplicaciones web y móviles',
+        text: 'Soy **Jhoann Sulca**, desarrollador y QA con 2 años de experiencia. Trabajo con Java, Next.js, Angular y Flutter.',
         image: {
             src: '/heroJhoann.jpg',
-            alt: 'Una persona tomandose una selfie',
-            caption: 'I´m Jhoann Dev'
+            alt: 'Jhoann Sulca frente a un edificio de vidrio'
         },
         actions: [
+            {
+                text: 'Ver proyectos',
+                href: '/projects'
+            },
             {
                 text: 'Contacto',
                 href: '/contact'
             }
         ]
-    },
-    subscribe: {
-        title: 'Subscribe to Dante Newsletter',
-        text: 'One update per week. All the latest posts directly in your inbox.',
-        formUrl: '#'
     },
     postsPerPage: 8,
     projectsPerPage: 8

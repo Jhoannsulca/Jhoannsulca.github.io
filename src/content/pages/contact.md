@@ -2,13 +2,12 @@
 title: Contacto
 seo:
   title: Contacto
-  description: ¡Contáctame por correo electrónico o redes sociales! Dime cómo puedo ayudarte.
+  description: Escríbele a Jhoann Sulca por correo electrónico, LinkedIn o Facebook.
 ---
 
-¡Gracias por contactame! Si tienes alguna pregunta, sugerencia o simplemente quieres compartir tu opinión, estoy a tu disposición. No dudes en contactarnos a través de cualquiera de los siguientes métodos:
+Si tienes una pregunta, una propuesta o quieres comentar alguno de mis proyectos, escríbeme:
 
-_Email:_
-No dudes en enviarme un correo electrónico a [jhoannsulcaquispe@gmail.com](jhoannsulcaquispe@gmail.com) y haré todo lo posible para responderte lo antes posible.
-
-_Redes Sociales:_
-Sígueme también en redes sociales. Sígueme en [LinkedIn](https://www.linkedin.com/in/jhoannsulca/) en [Facebook](https://www.facebook.com/Wadafa.shit/).
+- **Correo:** [jhoannsulcaquispe@gmail.com](mailto:jhoannsulcaquispe@gmail.com)
+- **LinkedIn:** [jhoannsulca](https://www.linkedin.com/in/jhoannsulca/)
+- **GitHub:** [Jhoannsulca](https://github.com/Jhoannsulca)
+- **Facebook:** [mi perfil](https://www.facebook.com/Wadafa.shit/)
