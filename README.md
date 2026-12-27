@@ -1,98 +1,44 @@
-# Dante - Astro & Tailwind CSS Theme by justgoodui.com
+# Portfolio de Jhoann Sulca
 
-Dante is a single-author blog and portfolio theme for Astro.js. Featuring a minimal, slick, responsive and content-focused design. For more Astro.js themes please check [justgoodui.com](https://justgoodui.com/).
+Código de [jhoannsulca.github.io](https://jhoannsulca.github.io/), mi portfolio como desarrollador y QA. Está hecho con [Astro](https://astro.build/) y Tailwind CSS.
 
-[![Deploy to Netlify Button](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/JustGoodUI/dante-astro-theme)
+![Vista del portfolio](public/compartir.jpg)
 
-If you click this☝️ button, it will create a new repo for you that looks exactly like this one, and sets that repo up immediately for deployment on Netlify.
+## Ejecutarlo en tu máquina
 
-## Theme Features:
+Necesitas Node.js 22.
 
-- ✅ Dark and light color mode
-- ✅ Hero section with bio
-- ✅ Portfolio collection
-- ✅ Pagination support
-- ✅ Post tags support
-- ✅ Subscription form
-- ✅ View transitions
-- ✅ Tailwind CSS
-- ✅ Mobile-first responsive layout
-- ✅ SEO-friendly with canonical URLs and OpenGraph data
-- ✅ Sitemap support
-- ✅ RSS Feed support
-- ✅ Markdown & MDX support
-
-## Template Integrations
-
-- @astrojs/tailwind - https://docs.astro.build/en/guides/integrations-guide/tailwind/
-- @astrojs/sitemap - https://docs.astro.build/en/guides/integrations-guide/sitemap/
-- @astrojs/mdx - https://docs.astro.build/en/guides/markdown-content/
-- @astrojs/rss - https://docs.astro.build/en/guides/rss/
-
-## Project Structure
-
-Inside of Dante Astro theme, you'll see the following folders and files:
-
-```text
-├── public/
-├── src/
-│   ├── components/
-│   ├── content/
-│   ├── data/
-│   ├── icons/
-│   ├── layouts/
-│   ├── pages/
-│   ├── styles/
-│   └── utils/
-├── astro.config.mjs
-├── package.json
-├── README.md
-└── tsconfig.json
+```bash
+npm ci
+npm run dev
 ```
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+Después abre http://localhost:4321.
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro (`.astro`) components.
+Para comprobar la versión final antes de publicarla, ejecuta `npm run build` y luego `npm run preview`.
 
-The `src/content/` directory contains "collections" of related Markdown and MDX documents. Use `getCollection()` to retrieve posts from `src/content/blog/`, and type-check your frontmatter using an optional schema. See [Astro's Content Collections docs](https://docs.astro.build/en/guides/content-collections/) to learn more.
+## Dónde cambiar cada cosa
 
-Any static assets, like images, can be placed in the `public/` directory.
+| Quiero cambiar | Archivo |
+|---|---|
+| Nombre, portada, menú y redes sociales | `src/data/site-config.ts` |
+| "Acerca de" y "Contacto" | `src/content/pages/` |
+| Proyectos | `src/content/projects/`, un archivo `.md` por proyecto |
+| Artículos del blog | `src/content/blog/`, un archivo `.md` por artículo |
+| Imágenes | `public/` |
 
-## Astro.js Commands
+Un proyecto aparece en la portada si tiene `isFeatured: true`. Se ordenan por `publishDate`, del más reciente al más antiguo.
 
-All commands are run from the root of the project, from a terminal:
+El blog está oculto porque aún no tiene artículos. Al publicar el primero, agrega el enlace al menú en `site-config.ts`.
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+Si borras un artículo o un proyecto y sigue apareciendo en tu máquina, elimina la carpeta `node_modules/.astro`.
 
-## Want to learn more about Astro.js?
+## Publicar cambios
 
-Check out [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+1. Crea una rama y haz ahí los cambios.
+2. Abre un pull request hacia `main`.
+3. Al fusionarlo, GitHub Actions publica el sitio.
 
-## Credits
+## Créditos y licencia
 
-- Demo content generate with [Chat GPT](https://chat.openai.com/)
-- Images for demo content from [Unsplash](https://unsplash.com/)
-
-## Astro Themes by Just Good UI
-
-- [Ovidius](https://github.com/JustGoodUI/ovidius-astro-theme) is a free single author blog theme.
-
-## License
-
-Licensed under the [GPL-3.0](https://github.com/JustGoodUI/dante-astro-theme/blob/main/LICENSE) license.
-
-## Correr
-- astro.config.mjs =>     site: siteConfig.website,
-- github.com => github.dev
-## Configurar las acciones de github
-- Crear archivo .github/workflows => deploy.yml
-- Settings > pages > source => github actions
-- Hacer commit en main y listo!
-
+Basado en la plantilla [Dante](https://github.com/JustGoodUI/dante-astro-theme), de Just Good UI. Se distribuye con la licencia [GPL-3.0](LICENSE).

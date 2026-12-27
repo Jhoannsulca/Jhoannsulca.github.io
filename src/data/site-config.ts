@@ -36,6 +36,10 @@ const siteConfig: SiteConfig = {
     title: 'Jhoann Amilcar Sulca Quispe',
     subtitle: 'Desarrollador y QA',
     description: 'Portfolio de Jhoann Sulca, desarrollador y QA. Aplicaciones web y móviles con Java, Next.js, Angular y Flutter.',
+    image: {
+        src: '/compartir.jpg',
+        alt: 'Jhoann Sulca, desarrollador y QA'
+    },
     // Cuando publiques tu primer artículo en src/content/blog, agrega { text: 'Blog', href: '/blog' }
     headerNavLinks: [
         {
